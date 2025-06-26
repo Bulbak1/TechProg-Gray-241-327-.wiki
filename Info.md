@@ -20,6 +20,31 @@
 
 <img src="https://github.com/Bulbak1/TechProg-Gray-241-327-/blob/documents/Use_case.jpg" width="60%">
 
+## Запросы к серверу и его ответы
+
+#### Аутентификация
+
+auth&<логин>&<пароль>
+
+→ sucess | error
+
+#### Регистрация
+
+reg&<логин>&<пароль>
+
+→ sucess | error
+
+#### Вычисление интеграла
+
+f&<a: double>&<b: double>&<n: int>
+
+→ res <результат: double> | error
+
+#### Тест Лагранжа
+
+Sh
+
+→ Многошаговый процесс с генерацией точек и проверкой ответа
 
 ### 
 ## Ход работы
